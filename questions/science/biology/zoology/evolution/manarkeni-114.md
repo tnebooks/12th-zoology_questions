@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_7652_1.png)
+![](question-7652-1.png)
 
 The picture shows that fossil succession happens on the earth. **This shows the mechanism of the relative dating technique as:**
 

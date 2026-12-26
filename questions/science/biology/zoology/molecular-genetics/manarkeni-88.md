@@ -14,6 +14,6 @@ tags:
 **Solution/Explanation:**
 The central dogma of molecular biology was proposed by Francis Crick
 
-![](question_49145_1.png)
+![](question-49145-1.png)
 
 **Hence, option C is the correct answer.**

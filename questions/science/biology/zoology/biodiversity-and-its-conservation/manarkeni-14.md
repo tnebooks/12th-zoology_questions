@@ -13,6 +13,6 @@ tags:
 ---
 Solution/Explanation:
 
-![](question_11043_1.png)
+![](question-11043-1.png)
 
 In the equation log S = log C + Z log A, for frugivorous birds and mammals of the tropical regions of different continents with high diversity, the value of the Regression coefficient that is Z( slope of the line) is 1.15. This is a steep line.

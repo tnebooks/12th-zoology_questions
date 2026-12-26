@@ -10,13 +10,13 @@ tags:
 ---
 A new type of organisms was discovered. To understand the characteristics of the organism various experiments were conducted. An experiment was conducted to identify its reproduction mechanism. The organsim reproduced as depicted in the image in order from A to D. Which type of reproduction would it belong to?
 
-![](question_24514_1.png)
+![](question-24514-1.png)
 
-![](question_24514_2.png)
+![](question-24514-2.png)
 
-![](question_24514_3.png)
+![](question-24514-3.png)
 
-![](question_24514_4.png)
+![](question-24514-4.png)
 
 ---
 **Solution/Explanation:**

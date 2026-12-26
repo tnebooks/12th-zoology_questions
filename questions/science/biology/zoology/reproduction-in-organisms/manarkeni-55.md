@@ -10,7 +10,7 @@ tags:
 ---
 The image depicts the life cycle of *Aurelia* in which the image B divides transverslly to produce many individuals.What is the process shown?
 
-![](question_25258_1.png)
+![](question-25258-1.png)
 
 ---
 **Solution/Explanation:

@@ -10,7 +10,7 @@ tags:
 ---
 Given below is the T<sup>2</sup> phage used in Hershey and Chase experiment to find out genetic material. **How T<sup>2</sup> phage is advantageous as experimental material in this experiment?**
 
-![](question_49106_1.png)
+![](question-49106-1.png)
 
 ---
 **Solution/Explanation:**

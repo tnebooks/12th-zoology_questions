@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_28620_1.png)
+![](question-28620-1.png)
 
 Which of the two diseases aims at the part shown in the image?
 

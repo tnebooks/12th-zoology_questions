@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24479_1.png)
+![](question-24479-1.png)
 
 Observe the image provided above. The process depicted in the image is an example of exogamy. **What does A, B and C depict in the image?**
 

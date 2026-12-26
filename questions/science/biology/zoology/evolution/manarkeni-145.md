@@ -10,7 +10,7 @@ tags:
 ---
 The picture shown below is the graph for industrial melanism.
 
-![](question_7687_1.png)
+![](question-7687-1.png)
 
 Find out which type of selection it belongs to,
 

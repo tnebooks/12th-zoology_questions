@@ -10,7 +10,7 @@ tags:
 ---
 Match column I with the name of the procedure to column II with the description of the procedure used in Assisted Reproductive Technology.
 
-![](question_13716_1.png)
+![](question-13716-1.png)
 
 ---
 **Solution/Explanation:**

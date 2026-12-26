@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11477_1.png)
+![](question-11477-1.png)
 
 In the image shown, the shape of the beak of the finches were modified over time because of droughts they were hardened thereby allowing them to eat harder seeds**. What does this represent?**
 

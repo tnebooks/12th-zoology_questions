@@ -10,7 +10,7 @@ tags:
 ---
 Given below is the image of ribosome. Rightly identify the region where Eukaryotic translation occurs.
 
-![](question_27868_1.png)
+![](question-27868-1.png)
 
 ---
 **Solution/Explanation:

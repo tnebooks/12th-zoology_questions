@@ -10,7 +10,7 @@ tags:
 ---
 **Match the RNA Polymerases with their functions**.
 
-![](question_31866_1.png)
+![](question-31866-1.png)
 
 **Choose the correct option.**
 

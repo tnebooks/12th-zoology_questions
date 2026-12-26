@@ -10,7 +10,7 @@ tags:
 ---
 Given below is the amnioentesis screening procedure.Identify the correct labels.
 
-![](question_24720_1.png)
+![](question-24720-1.png)
 
 ---
 **Solution/Explanation:

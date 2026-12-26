@@ -10,7 +10,7 @@ tags:
 ---
 Match column I which has antibody-antigen interaction with their definitions in column II.
 
-![](question_10116_1.png)
+![](question-10116-1.png)
 
 **Identify the correct matchings.**
 

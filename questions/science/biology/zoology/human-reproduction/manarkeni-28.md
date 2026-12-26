@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9654_1.png)
+![](question-9654-1.png)
 
 **Match column I with the type of twins with column II having the description. Identify the correct option**
 

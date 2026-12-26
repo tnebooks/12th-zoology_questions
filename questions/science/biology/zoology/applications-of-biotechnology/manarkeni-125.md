@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24131_1.png)
+![](question-24131-1.png)
 
 Analyse the following image. **Draw out INCORRECT interpretations related to the image.**
 

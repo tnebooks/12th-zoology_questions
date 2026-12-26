@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_36_1.png)
+![](question-36-1.png)
 
 **Match column I which has the names of the disease causing agents with column II which has the vectors that transmit the disease and the name of the disease caused by these agents.**
 

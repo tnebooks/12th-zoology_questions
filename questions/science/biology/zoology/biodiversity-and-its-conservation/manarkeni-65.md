@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_31829_1.png)
+![](question-31829-1.png)
 
 Polar bears are found in polar regions. **What will you call the region that has undergone high biodiversity and native species destruction?
 What will you call the polar bears living in the region?**

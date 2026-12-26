@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_13721_1.png)
+![](question-13721-1.png)
 
 **In the image given above. Identify which number label is the Amniotic Fluid.**
 
@@ -16,7 +16,7 @@ tags:
 **Solution/Explanation:
 **
 
-![](question_13721_2.png)
+![](question-13721-2.png)
 
 Amniotic fluid is labeled 2
 Thus, the answer is B.

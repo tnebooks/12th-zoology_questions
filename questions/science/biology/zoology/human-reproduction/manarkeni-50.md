@@ -10,7 +10,7 @@ tags:
 ---
 **Observe the image and select the correct statement that validates the respective part.**
 
-![](question_24563_1.jpg)
+![](question-24563-1.jpg)
 
 ---
 **Solution/Explanation:

@@ -10,7 +10,7 @@ tags:
 ---
 In the image given below, you can see various types of rabbits having different phenotypes because of multiple allelism.
 
-![](question_49328_1.png)
+![](question-49328-1.png)
 
 **How many alleles will be present in each individual rabbit?**
 

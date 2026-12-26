@@ -10,7 +10,7 @@ tags:
 ---
 In a murder case the police have collected some blood cells from the victims finger and given it for DNA finger printing. They have identified three suspects who were there in the scenario as suspects. To identify the murderer they sought the help of forensic analyst who have run a DNA finger printing on all the three suspects and submitted the results. **From the result submitted by the analyst find out who is the murderer?**
 
-![](question_49173_1.png)
+![](question-49173-1.png)
 
 ---
 **Solution/Explanation:**

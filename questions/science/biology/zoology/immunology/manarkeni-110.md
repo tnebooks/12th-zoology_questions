@@ -10,9 +10,9 @@ tags:
 ---
 From the below image given, pick non-organ specific autoimmune diseases:
 
-![](question_28623_1.png)
+![](question-28623-1.png)
 
-![](question_28623_2.png)
+![](question-28623-2.png)
 
 ---
 **Solution/Explanation:

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10071_1.png)
+![](question-10071-1.png)
 
 Three patients give their blood samples for HIV tests as shown in the table. **Based on the results which all patient/patients are HIV positive.**
 

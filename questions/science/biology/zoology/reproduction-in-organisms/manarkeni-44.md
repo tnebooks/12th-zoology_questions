@@ -10,7 +10,7 @@ tags:
 ---
 In humans, sperm and egg fuses to form zygote. Zygote would develop to produce offspring(s). As we can observe in the image, sperm is smaller compared to egg. What type of fertilization takes place in human reproduction?
 
-![](question_24509_1.png)
+![](question-24509-1.png)
 
 ---
 **Solution/Explanation:**

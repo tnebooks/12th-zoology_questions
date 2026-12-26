@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_7700_1.png)
+![](question-7700-1.png)
 
 **Look at the picture and find out what type of prezygotic isolation is depicted with the help of the hint given:**
 

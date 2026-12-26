@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10084_1.png)
+![](question-10084-1.png)
 
 **Identify the kind of innate immunity barrier depicted in the image above.**
 

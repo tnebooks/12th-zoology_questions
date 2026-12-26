@@ -8,16 +8,16 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_22683_1.png)
+![](question-22683-1.png)
 
-![](question_22683_2.png)
+![](question-22683-2.png)
 
 Look at the diagram of the mammary gland given. **Based on the diagram match column I which has the number labels in the diagram with actual labels in column II.**
 
 ---
 **Solution/Explanation:**
 
-![](question_22683_3.png)
+![](question-22683-3.png)
 
 (i) - suspensory ligament
 (ii) - lobe

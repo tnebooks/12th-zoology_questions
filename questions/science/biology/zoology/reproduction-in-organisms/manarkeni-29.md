@@ -10,7 +10,7 @@ tags:
 ---
 In the image, we could observe that the gametes are not similar to each other. The type of fertilization between these gametes is called ____________.
 
-![](question_24473_1.png)
+![](question-24473-1.png)
 
 ---
 **Solution/Explanation:**

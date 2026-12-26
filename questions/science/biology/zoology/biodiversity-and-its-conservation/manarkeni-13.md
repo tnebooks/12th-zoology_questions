@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11042_1.png)
+![](question-11042-1.png)
 
 **Alexander von Humboldt, showed the relationship between species richness and area by equation and a graph as shown below. Why does the line represent the equation curving at the end?**
 

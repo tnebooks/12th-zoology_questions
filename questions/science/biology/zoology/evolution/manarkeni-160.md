@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_7703_1.png)
+![](question-7703-1.png)
 
 **Observe the graph given and find out the mechanism involved:**
 

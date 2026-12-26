@@ -10,7 +10,7 @@ tags:
 ---
 Match the following types of syngamy with their representative organisms.
 
-![](question_24510_1.png)
+![](question-24510-1.png)
 
 **Choose the correct answer.**
 

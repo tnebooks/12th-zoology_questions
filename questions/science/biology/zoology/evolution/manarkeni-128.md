@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-**![](question_7669_1.png)**
+**![](question-7669-1.png)**
 
 **Observe the picture and find out which theory is proven by this process:**
 

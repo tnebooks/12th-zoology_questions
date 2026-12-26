@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11121_1.png)
+![](question-11121-1.png)
 
 **Match the type of isolation barrier given in column I to the example given in column II.**
 

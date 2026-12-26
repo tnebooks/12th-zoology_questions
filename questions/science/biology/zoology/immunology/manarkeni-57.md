@@ -10,7 +10,7 @@ tags:
 ---
 The teacher checked the body temperature of different students and the data is tabulated in the column below.
 
-![](question_28586_1.png)
+![](question-28586-1.png)
 
 **What could be the possible reason for the rise in temperature in Riya and Diya?**
 

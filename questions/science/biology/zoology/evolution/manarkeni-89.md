@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11476_1.png)
+![](question-11476-1.png)
 
 Ram and Sita are the parents of Luv and Kush. Ram has dark black curly hair and Sita has dark brown straight hair. Luv has dark black straight hair and Kush has dark brown curly hair**.
 The characteristic of Luv and Kush's hair is due to ______.**

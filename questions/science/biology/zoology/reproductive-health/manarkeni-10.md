@@ -10,7 +10,7 @@ tags:
 ---
 Match the terms in column I with their meanings in column II.
 
-![](question_12122_1.png)
+![](question-12122-1.png)
 
 Identify the correct matchings.
 

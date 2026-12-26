@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_22729_1.png)
+![](question-22729-1.png)
 
 Given are events occurring during fertilization**.
 **

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1344_1.png)
+![](question-1344-1.png)
 
 **Match column I containing the definition to column II containing the rule names.**
 

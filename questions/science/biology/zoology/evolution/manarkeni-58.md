@@ -1,10 +1,10 @@
 ---
 choices:
-  - "![](question_11182_1.png)"
-  - "![](question_11182_3.png)"
-  - "![](question_11182_4.png)"
+  - "![](question-11182-1.png)"
+  - "![](question-11182-3.png)"
+  - "![](question-11182-4.png)"
 answers:
-  - "![](question_11182_2.png)"
+  - "![](question-11182-2.png)"
 tags:
   - "manarkeni"
 ---

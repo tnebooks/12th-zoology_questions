@@ -11,7 +11,7 @@ tags:
 **Find out a and b in the diagram given below:
 **
 
-![](question_49158_1.png)
+![](question-49158-1.png)
 
 ---
 **Solution/Explanation:**

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10791_1.png)
+![](question-10791-1.png)
 
 **The above image shows the sewage treatment process. It has a few missing stages named I, II, III, and IV. Identify the option which shows the correct label for these stages.**
 
@@ -16,7 +16,7 @@ tags:
 **Solution/Explanation:
 **
 
-![](question_10791_2.png)
+![](question-10791-2.png)
 
 I-Removecoarse solids sand and grit II- Primary sludge III- Secondary sludge IV -Production of biogas.
 Thus, the answer is B.

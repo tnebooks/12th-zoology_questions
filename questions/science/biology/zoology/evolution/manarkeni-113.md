@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-**![](question_7651_1.png)**
+**![](question-7651-1.png)**
 
 **Observe the picture and find out what is era that is depicted.**
 

@@ -10,7 +10,7 @@ tags:
 ---
 Snails (Limnaea) A and B have dextral (D) and sinistral (d) coiling respectively. If A being male and B being female are crossed, what will be the phenotype of their progeny?
 
-![](question_20498_1.png)
+![](question-20498-1.png)
 
 ---
 **Solution/Explanation:**

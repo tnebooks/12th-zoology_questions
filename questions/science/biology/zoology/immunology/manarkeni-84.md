@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_31800_1.png)
+![](question-31800-1.png)
 
 Observe the image and identify the process shown in the figure.
 

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10780_1.png)
+![](question-10780-1.png)
 
 **Match column I with types of Pollutants to column II pollutants.**
 

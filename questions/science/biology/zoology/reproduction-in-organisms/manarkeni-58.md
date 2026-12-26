@@ -10,7 +10,7 @@ tags:
 ---
 The given image is sporulation in Amoeba. Identify the labels.
 
-![](question_25261_1.png)
+![](question-25261-1.png)
 
 ---
 **Solution/Explanation:

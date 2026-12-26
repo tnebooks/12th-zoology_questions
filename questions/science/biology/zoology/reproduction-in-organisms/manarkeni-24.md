@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9590_1.png)
+![](question-9590-1.png)
 
 **Amoeba multiplying is shown in the figure above. Can you tell what stage of multiplication is shown in the image?**
 

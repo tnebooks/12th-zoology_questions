@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1308_1.png)
+![](question-1308-1.png)
 
 **Match the chemical names in Column I with the names of the bacteria that produce the chemicals in Column II.**
 

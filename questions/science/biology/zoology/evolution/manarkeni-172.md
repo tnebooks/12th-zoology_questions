@@ -10,7 +10,7 @@ tags:
 ---
 If there are 6 red bugs in Image 1 from which two migrated to Image 2 in which already 3 red bugs existed. Now calculate the gene frequency of red bugs in Image 2 after migration.
 
-![](question_26510_1.png)
+![](question-26510-1.png)
 
 ---
 **Solution/Explanation:

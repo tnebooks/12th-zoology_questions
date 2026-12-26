@@ -10,7 +10,7 @@ tags:
 ---
 Match the name of the drug given in column I with the description of the drug given in column II.
 
-![](question_26701_1.png)
+![](question-26701-1.png)
 
 Identify the correct matching.
 

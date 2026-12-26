@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24438_1.png)
+![](question-24438-1.png)
 
 **Arrange the steps of cloning in correct order.**
 

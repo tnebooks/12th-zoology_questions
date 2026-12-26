@@ -10,7 +10,7 @@ tags:
 ---
 Given image depicts structure of insulin. Identify the number of amino acids present in both A and B chain.
 
-![](question_4537_1.png)
+![](question-4537-1.png)
 
 ---
 **Solution/Explanation:**

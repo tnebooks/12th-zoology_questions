@@ -8,9 +8,9 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_28649_1.png)
+![](question-28649-1.png)
 
-![](question_28649_2.png)
+![](question-28649-2.png)
 
 Observe the images. **What is this animal behaviour to attract a mate and exhibit their desire to copulate known as?**
 

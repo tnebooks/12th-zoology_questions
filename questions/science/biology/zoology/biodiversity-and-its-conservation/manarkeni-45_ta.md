@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11087_1.png)
+![](question-11087-1.png)
 
 **சரியாகப் பொருந்தியுள்ள தெரிவை அடையாளம் காண்க.**
 

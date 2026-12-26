@@ -10,7 +10,7 @@ tags:
 ---
 Reena set up a PCR experiment. She arranged the PCR machine as shown in the table.
 
-![](question_24400_1.png)
+![](question-24400-1.png)
 
 Analyse the above mentioned setting in the table. **What will be the possible result that might happen in this PCR experiment?**
 

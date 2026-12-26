@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_22705_1.png)
+![](question-22705-1.png)
 
 In the above graph, LH and FSH secreted by the anterior pituitary gland are shown. Based on this, If a woman wants to keep track of her ovulation, **what levels of hormone should she be concerned with?**
 

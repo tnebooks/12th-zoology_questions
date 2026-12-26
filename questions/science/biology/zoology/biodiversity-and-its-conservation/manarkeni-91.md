@@ -11,7 +11,7 @@ tags:
 Elephants and tigers entering and threatening the villagers near nilgiris is a common problem in Coimbatore and surrounding districts.
 Why do they intrude into common land?
 
-![](question_28679_1.png)
+![](question-28679-1.png)
 
 ---
 **Solution/ Explanation:

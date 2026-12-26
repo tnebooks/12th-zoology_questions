@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_13323_1.png)
+![](question-13323-1.png)
 
 **Match column I with column II based on the methods of birth control.**
 

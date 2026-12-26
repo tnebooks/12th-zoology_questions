@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24918_1.png)
+![](question-24918-1.png)
 
 Observe the image. **Identify the parts that are labeled as 1, 2, 3, 4, 5, 6, 7, 8 and 9.**
 

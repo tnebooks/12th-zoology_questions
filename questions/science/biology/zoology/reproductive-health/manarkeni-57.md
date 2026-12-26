@@ -10,7 +10,7 @@ tags:
 ---
 Given below is the pregnency chart with trimesters.Identify at which trimester and weeks is amniocentesis done.
 
-![](question_24718_1.png)
+![](question-24718-1.png)
 
 ---
 **Solution/Explanation:

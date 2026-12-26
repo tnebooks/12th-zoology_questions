@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9646_1.png)
+![](question-9646-1.png)
 
 **Match column I containing the menstrual disorder to column II containing the description of the disorder. Identify the correct answer**
 

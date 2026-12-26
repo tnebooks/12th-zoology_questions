@@ -10,7 +10,7 @@ tags:
 ---
 If a normal man marries a carrier female for haemophilia, what are the probabilities of their children getting affected?
 
-![](question_20511_1.png)
+![](question-20511-1.png)
 
 Identify the correct matching.
 

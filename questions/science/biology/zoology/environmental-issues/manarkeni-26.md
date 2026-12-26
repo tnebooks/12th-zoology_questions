@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10805_1.png)
+![](question-10805-1.png)
 
 **Ramesh saw the following in a lake close to his house in Pallikarnai. What explains his observations?**
 

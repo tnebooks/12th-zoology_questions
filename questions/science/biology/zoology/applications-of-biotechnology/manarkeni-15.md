@@ -10,7 +10,7 @@ tags:
 ---
 **Which of the following is true about the image shown below?**
 
-![](question_4557_1.jpg)
+![](question-4557-1.jpg)
 
 ---
 **Solution/Explanation:**

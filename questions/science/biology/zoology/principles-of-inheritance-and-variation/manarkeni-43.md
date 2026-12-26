@@ -10,7 +10,7 @@ tags:
 ---
 Find out the types of chromosomes represented in the picture:
 
-![](question_20475_1.png)
+![](question-20475-1.png)
 
 ---
 **Solution/Explanation:**

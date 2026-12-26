@@ -11,7 +11,7 @@ tags:
 **Match column I with II.
 
 **
-![](question_20503_1.png)
+![](question-20503-1.png)
 
 Identify the correct matching:
 

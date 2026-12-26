@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11170_1.png)
+![](question-11170-1.png)
 
 **Look at the table and tell which period was called the Age of fishes ?**
 

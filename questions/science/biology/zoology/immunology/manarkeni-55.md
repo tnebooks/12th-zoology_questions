@@ -10,7 +10,7 @@ tags:
 ---
 **Match the following.**
 
-![](question_28584_1.png)
+![](question-28584-1.png)
 
 **Identify the correct matching.**
 

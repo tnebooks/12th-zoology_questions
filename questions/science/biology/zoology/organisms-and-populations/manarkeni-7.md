@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1330_1.png)
+![](question-1330-1.png)
 
 **In the table above four biomes and their characteristic features are given. Identify the biome which is labeled wrong.**
 

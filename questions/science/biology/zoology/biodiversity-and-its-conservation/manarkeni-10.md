@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11039_1.png)
+![](question-11039-1.png)
 
 **Look at the table given above. What conclusion can you draw based on the information given?**
 

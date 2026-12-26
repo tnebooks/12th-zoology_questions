@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11461_1.png)
+![](question-11461-1.png)
 
 **Look at the picture and identify to which theory of evolution does it correspond with?**
 

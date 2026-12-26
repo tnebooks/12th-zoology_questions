@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24526_1.png)
+![](question-24526-1.png)
 
 Observe the image. **Figure out part labeled as 'F'. Draw out INCORRECT statements related to it.**
 

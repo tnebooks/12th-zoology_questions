@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11109_1.png)
+![](question-11109-1.png)
 
 **Select the option that correctly matches the National parks and Wildlife Sanctuaries in Tamil Nadu with its description.**
 

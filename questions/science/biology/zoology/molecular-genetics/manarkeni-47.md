@@ -10,7 +10,7 @@ tags:
 ---
 From the diagram find out which forms the physical and funtional unit of heredity.
 
-![](question_49095_1.png)
+![](question-49095-1.png)
 
 ---
 **Solution/Explanation:**

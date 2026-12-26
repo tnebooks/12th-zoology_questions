@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11087_1.png)
+![](question-11087-1.png)
 
 **Identify the option with the correct match.**
 

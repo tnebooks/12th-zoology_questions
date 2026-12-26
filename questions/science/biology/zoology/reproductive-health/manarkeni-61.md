@@ -10,7 +10,7 @@ tags:
 ---
 Kausi went to hospital with her mom and saw the following chart hung outside.Her mom told her that one is for male and another is female.Help her out to find out the same:
 
-![](question_24722_1.png)
+![](question-24722-1.png)
 
 ---
 **Solution/Explanation:

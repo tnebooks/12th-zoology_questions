@@ -10,7 +10,7 @@ tags:
 ---
 Match column I containing the menstrual disorder to column II containing the description of the disorder.
 
-![](question_22723_1.png)
+![](question-22723-1.png)
 
 Identify the correct answer.
 

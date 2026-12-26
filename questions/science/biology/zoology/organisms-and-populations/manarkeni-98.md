@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_28684_1.png)
+![](question-28684-1.png)
 
 What is this adaptation shown above in the image? Why do they do so?
 

@@ -10,7 +10,7 @@ tags:
 ---
 **Observe the image and select the site where spermatozoa undergo physiological maturation.**
 
-![](question_24559_1.png)
+![](question-24559-1.png)
 
 ---
 **Solution/Explanation:**

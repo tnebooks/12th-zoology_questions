@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9651_1.png)
+![](question-9651-1.png)
 
 **Given are events occurring during fertilization. Select the options that show the events arranged in the correct sequence/order.
 **

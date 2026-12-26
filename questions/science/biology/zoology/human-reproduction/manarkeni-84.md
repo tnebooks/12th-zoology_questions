@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24735_1.png)
+![](question-24735-1.png)
 
 Analyse the graph. The oxytocin level is found to be high during parturition. **What will be the effect, if oxytocin level decreases during parturition?**
 

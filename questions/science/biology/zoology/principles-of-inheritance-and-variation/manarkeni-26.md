@@ -15,6 +15,6 @@ In order to study genic balance in drosophila, Bridges crossed a triploid female
 
 The theory of genic balance given by Calvin Bridges (1926) states that instead of XY chromosomes, sex is determined by the genic balance or ratio between X-chromosomes and autosome genomes. It is applicable to *Drosophila melanogaster*.
 
-![](question_4545_1.png)
+![](question-4545-1.png)
 
 Hence the correct answer is option C.

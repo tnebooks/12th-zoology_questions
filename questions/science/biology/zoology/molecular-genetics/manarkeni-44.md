@@ -10,7 +10,7 @@ tags:
 ---
 **Pick out the correct statement:**
 
-![](question_49288_1.png)
+![](question-49288-1.png)
 
 ---
 **Solution/Explanation:**

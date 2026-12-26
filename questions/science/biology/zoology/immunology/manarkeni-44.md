@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10117_1.png)
+![](question-10117-1.png)
 
 The figure shows the structure of an antibody. **The epitope will bind with which part of the antibody?**
 

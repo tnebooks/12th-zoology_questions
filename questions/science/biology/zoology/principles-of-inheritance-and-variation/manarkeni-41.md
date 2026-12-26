@@ -10,7 +10,7 @@ tags:
 ---
 Given below is the Human Karyotyping. How normal and abnormal chromosomes are identified in karyotyping?
 
-![](question_20473_1.png)
+![](question-20473-1.png)
 
 ---
 **Solution/Explanation:**

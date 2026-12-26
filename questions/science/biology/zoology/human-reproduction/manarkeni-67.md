@@ -11,7 +11,7 @@ tags:
 **Match the following.
 **
 
-![](question_24599_1.png)
+![](question-24599-1.png)
 
 **Identify the correct option.**
 

@@ -10,7 +10,7 @@ tags:
 ---
 Find out the disease represented in the following Pedigree Chart:
 
-![](question_20462_1.png)
+![](question-20462-1.png)
 
 ---
 **Solution/Explanation:**

@@ -10,7 +10,7 @@ tags:
 ---
 From a crime scene, police got the hair sample of 3 suspects. The hair sample was sent for amplification and DNA fingerprinting. The result obtained was as shown in the below image.
 
-![](question_24133_1.png)
+![](question-24133-1.png)
 
 **Analyse the correct criminal from the 3 suspects?**
 

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11132_1.png)
+![](question-11132-1.png)
 
 **Look at the table and identify the extinction periods where the estimated percentage of marine animals extinct has the same number of species and genera extinction.**
 

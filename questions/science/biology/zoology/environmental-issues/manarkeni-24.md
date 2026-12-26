@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10803_1.png)
+![](question-10803-1.png)
 
 **What type of waste is shown in the image?**
 

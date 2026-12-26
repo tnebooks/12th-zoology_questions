@@ -10,9 +10,9 @@ tags:
 ---
 The image represents budding in Hydra and Spongilla.Identify which exhibits what type of budding?
 
-![](question_25262_1.png)
+![](question-25262-1.png)
 
-![](question_25262_2.png)
+![](question-25262-2.png)
 
 ---
 **Solution/Explanation:

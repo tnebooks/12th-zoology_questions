@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11175_1.png)
+![](question-11175-1.png)
 
 **Match column I with the era, period, or epochs given in column II.**
 

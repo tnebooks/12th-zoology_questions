@@ -11,7 +11,7 @@ tags:
 Maya and her classmates went to a field trip on a rainy day. Maya's school van met with an accident during the field trip. The reason was later found that the van carried 90 students, but its actual capacity was only 30.
 What may be the possible reason behind the accident after observing the above situation?
 
-![](question_28662_1.png)
+![](question-28662-1.png)
 
 ---
 **Solution/Explanation:

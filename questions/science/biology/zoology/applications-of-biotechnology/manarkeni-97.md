@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9882_1.png)
+![](question-9882-1.png)
 
 **What type of ELISA is shown in the image above? Also the presence of what substance is detected in the sample?**
 

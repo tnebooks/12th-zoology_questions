@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24423_1.png)
+![](question-24423-1.png)
 
 A farmer had a sugarcane farm. He selected certain plants and bred them seprately to get the desired plants with good height. **What process is used here?**
 

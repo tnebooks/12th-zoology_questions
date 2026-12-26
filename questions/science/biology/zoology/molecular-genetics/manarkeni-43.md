@@ -10,7 +10,7 @@ tags:
 ---
 **The condition of sickle cell anaemia is given below, Observe and find out the type of mutation that results in sickle cell anaemia.**
 
-![](question_49287_1.png)
+![](question-49287-1.png)
 
 ---
 **Solution/Explanation:**

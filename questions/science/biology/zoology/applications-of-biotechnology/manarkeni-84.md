@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9864_1.png)
+![](question-9864-1.png)
 
 **What is the cartoon shown trying to depict?**
 

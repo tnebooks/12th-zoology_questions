@@ -10,7 +10,7 @@ tags:
 ---
 From the given diagram rightly identify the parts marked as 1,2,3.
 
-![](question_27873_1.png)
+![](question-27873-1.png)
 
 ---
 **Solution/Explanation:

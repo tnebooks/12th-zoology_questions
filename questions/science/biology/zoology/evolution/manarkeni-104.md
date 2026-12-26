@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11499_1.png)
+![](question-11499-1.png)
 
 **Look at the table above and tell in the Paleozoic era what were the two species which did not exist?**
 

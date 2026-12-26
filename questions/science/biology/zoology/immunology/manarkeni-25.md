@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10090_1.png)
+![](question-10090-1.png)
 
 **Identify the option that is NOT correct for active and passive immunity.**
 
@@ -17,6 +17,6 @@ tags:
 
 **
 
-![](question_10090_2.png)
+![](question-10090-2.png)
 
 Hence, the correct answer is option A.

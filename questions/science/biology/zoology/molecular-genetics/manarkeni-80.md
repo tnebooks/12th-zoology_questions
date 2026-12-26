@@ -10,7 +10,7 @@ tags:
 ---
 **Match column I with column II:**
 
-![](question_49136_1.png)
+![](question-49136-1.png)
 
 **Identify the correct anser:**
 

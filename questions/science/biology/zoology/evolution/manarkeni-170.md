@@ -10,7 +10,7 @@ tags:
 ---
 Calculate the gene frequency of population of Red in image A and population of Blue in image B.
 
-![](question_26508_1.png)
+![](question-26508-1.png)
 
 ---
 **Solution/Explanation:

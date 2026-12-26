@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10788_1.png)
+![](question-10788-1.png)
 
 **In a wastewater treatment system acquatic plants are used. What is the main purpose of these plants?**
 

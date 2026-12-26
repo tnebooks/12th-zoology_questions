@@ -10,7 +10,7 @@ tags:
 ---
 Chintu was continously watching a lizard in the wall of his house for few days and was surprised to see the following phenomenon happening.What is the phenomenon taking place?
 
-![](question_25266_1.png)
+![](question-25266-1.png)
 
 ---
 **Solution/Explanation:

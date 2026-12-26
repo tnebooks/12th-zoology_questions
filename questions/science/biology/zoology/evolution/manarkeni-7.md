@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11122_1.png)
+![](question-11122-1.png)
 
 In the given image,two different coloured flowers were crossed producing F1 generation to be fertile but when selfed produced sterile F2.
 **What kind of isolation barrier is seen in flower plant X?**

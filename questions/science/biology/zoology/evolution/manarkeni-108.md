@@ -10,7 +10,7 @@ tags:
 ---
 In the picture given below, the swan neck flask when broken and exposed to air shows microbial growth. **From this experiment, find out which theory can be disproved.**
 
-![](question_7646_1.png)
+![](question-7646-1.png)
 
 ---
 **Solution/Explanation:**

@@ -11,9 +11,9 @@ tags:
 Sheela a goat farmer in Tamilnadu went on a trip to Kashmir and was surprised to see the difference in fur coat of both the goat varieties.
 What is the adaptation shown here?
 
-![](question_28645_1.png)
+![](question-28645-1.png)
 
-![](question_28645_2.png)
+![](question-28645-2.png)
 
 ---
 **Solution/Explanation:

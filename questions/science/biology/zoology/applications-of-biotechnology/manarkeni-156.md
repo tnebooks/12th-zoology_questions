@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24441_1.png)
+![](question-24441-1.png)
 
 Analyse the graph. **Draw out correct interpretations related to the figure showing cloning in animals.**
 

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_26427_1.png)
+![](question-26427-1.png)
 
 **Observe the image. Identify the correct sequences of steps involved in IVF procedure.
 **

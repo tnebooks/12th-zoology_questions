@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1337_1.png)
+![](question-1337-1.png)
 
 **Look at the image provided above. From the above image, what can you conclude about the survival of fish in their respective niche?**
 

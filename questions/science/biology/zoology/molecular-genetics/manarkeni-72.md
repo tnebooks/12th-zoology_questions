@@ -10,7 +10,7 @@ tags:
 ---
 The chemical structure of RNA is given below. Find out the number of free hydroxyl group present:
 
-![](question_49123_1.png)
+![](question-49123-1.png)
 
 ---
 **Solution/Explanation:**

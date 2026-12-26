@@ -10,7 +10,7 @@ tags:
 ---
 Identify the technique of ART, depicted in the image.
 
-![](question_26429_1.png)
+![](question-26429-1.png)
 
 ---
 **Solution/Explanation:

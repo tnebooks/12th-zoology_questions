@@ -11,9 +11,9 @@ tags:
 Kausar came across some insects which were weird in appearance like leaves and stick.
 What is the phenomenon technically called as?
 
-![](question_28646_1.png)
+![](question-28646-1.png)
 
-![](question_28646_2.png)
+![](question-28646-2.png)
 
 ---
 **Solution/Explanation:**

@@ -10,7 +10,7 @@ tags:
 ---
 Study the pedigree chart given below. What does it show?
 
-![](question_20483_1.png)
+![](question-20483-1.png)
 
 ---
 **Solution/Explanation:**

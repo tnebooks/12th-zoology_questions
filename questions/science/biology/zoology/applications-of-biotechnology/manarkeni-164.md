@@ -11,7 +11,7 @@ tags:
 **From the given image below, identify X.
 **
 
-![](question_33628_1.png)
+![](question-33628-1.png)
 
 ---
 **Solution/Explanation:**

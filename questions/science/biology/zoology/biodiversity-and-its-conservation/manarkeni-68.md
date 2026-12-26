@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_31832_1.png)
+![](question-31832-1.png)
 
 The teacher showed a picture indicating species diversity in 2 separate regions indicating a hotspot and a coldspot.
 

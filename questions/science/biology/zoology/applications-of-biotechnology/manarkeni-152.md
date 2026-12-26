@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24437_1.png)
+![](question-24437-1.png)
 
 Observe the image. **Identify 1, 2 and 3 in the image.**
 

@@ -10,7 +10,7 @@ tags:
 ---
 Structure of human ovum is provided in the image. It has a single nucleus. What would happen if there were multiple nuclei in the human ovum that were unfertilized?
 
-![](question_24645_1.png)
+![](question-24645-1.png)
 
 ---
 **Solution/Explanation:

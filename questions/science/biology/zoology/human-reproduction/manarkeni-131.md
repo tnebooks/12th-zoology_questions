@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_22707_1.png)
+![](question-22707-1.png)
 
 **Statement 1:** LH surge during the middle of the menstrual cycle ruptures the Graafian follicles.
 **Statement 2:** LH surge helps in the release of the tertiary oocyte from the ovary walls into the peritoneal cavity.

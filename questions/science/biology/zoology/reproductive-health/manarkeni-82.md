@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_26441_1.png)
+![](question-26441-1.png)
 
 **The given image depicts TESE technology. Which of the following tissues are being extracted for the procedure?**
 

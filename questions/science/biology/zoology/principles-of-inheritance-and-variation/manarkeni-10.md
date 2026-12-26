@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_4490_1.png)
+![](question-4490-1.png)
 
 Observe the given allellic combinations in the chromosomes. **Figure out which of the above set of chromosomes can produce Rh-ve blood group?**
 

@@ -10,7 +10,7 @@ tags:
 ---
 Find out the parts of the transcriptional unit a,b,c,d and e.
 
-![](question_49147_1.png)
+![](question-49147-1.png)
 
 ---
 **Solution/Explanation:**

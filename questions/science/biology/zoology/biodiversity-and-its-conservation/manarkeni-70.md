@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_31834_1.png)
+![](question-31834-1.png)
 
 **Which among the following images can be a hotspot?**
 

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24588_1.png)
+![](question-24588-1.png)
 
 Observe the diagram. **Find out the missing parts of the mammary gland?**
 

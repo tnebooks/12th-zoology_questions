@@ -10,7 +10,7 @@ tags:
 ---
 Observe the picture and find out the condition in A and B.
 
-![](question_20604_1.png)
+![](question-20604-1.png)
 
 ---
 **Solution/Explanation:**

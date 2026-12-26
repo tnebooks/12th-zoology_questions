@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1259_1.png)
+![](question-1259-1.png)
 
 **The table above shows the following details of three patients- the disease-causing agent, symptoms, and site of infection. Based on this** **identify the disease each patient is suffering from.**
 

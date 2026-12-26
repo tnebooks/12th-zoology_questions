@@ -10,7 +10,7 @@ tags:
 ---
 Nyha was pregnent by six months and her amniocentesis report came out like the below given image.What is the abnormality?
 
-![](question_24724_1.png)
+![](question-24724-1.png)
 
 ---
 **Solution/Eplanation:

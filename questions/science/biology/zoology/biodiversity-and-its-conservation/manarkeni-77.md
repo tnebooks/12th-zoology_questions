@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_31841_1.png)
+![](question-31841-1.png)
 
 Observe the images P, Q, and R. The following animals are extinct. **Identify what kind of extinction occurred in each of these three animals.**
 

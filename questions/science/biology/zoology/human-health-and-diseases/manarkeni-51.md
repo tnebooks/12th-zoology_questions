@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_25215_1.png)
+![](question-25215-1.png)
 
 **Match the name of the drug given in column I with a description of the drug given in column II.**
 

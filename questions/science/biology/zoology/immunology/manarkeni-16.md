@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_10079_1.png)
+![](question-10079-1.png)
 
 **What type of barrier provided by innate immunity is shown in the image?**
 

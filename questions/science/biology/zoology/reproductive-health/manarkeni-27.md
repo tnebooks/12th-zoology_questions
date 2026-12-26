@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_13702_1.png)
+![](question-13702-1.png)
 
 In the table above, details of three patients are given. **Based on the informations identify the diseases that the patients are suffering from.**
 

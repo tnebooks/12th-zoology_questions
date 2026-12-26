@@ -10,7 +10,7 @@ tags:
 ---
 Analyze the image given below and identify the sex of offsprings P and Q.
 
-![](question_4536_1.png)
+![](question-4536-1.png)
 
 ---
 **Solution/Explanation:**

@@ -11,7 +11,7 @@ tags:
 During the course of evolution the neck of Giraffe, got evolved to shorter neck to longer ones.
 Why do you think has the evolution occured?
 
-![](question_28647_1.png)
+![](question-28647-1.png)
 
 ---
 **Solution/Explanation:

@@ -1,16 +1,16 @@
 ---
 choices:
-  - "![](question_31869_2.png)"
-  - "![](question_31869_4.png)"
-  - "![](question_31869_5.png)"
+  - "![](question-31869-2.png)"
+  - "![](question-31869-4.png)"
+  - "![](question-31869-5.png)"
 answers:
-  - "![](question_31869_3.png)"
+  - "![](question-31869-3.png)"
 tags:
   - "manarkeni"
 ---
 What would be the structure of mRNA transcribed from the structural gene given in the image below?
 
-![](question_31869_1.png)
+![](question-31869-1.png)
 
 **Choose the correct option.**
 

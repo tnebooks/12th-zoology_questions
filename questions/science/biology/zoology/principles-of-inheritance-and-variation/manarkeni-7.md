@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_4487_1.png)
+![](question-4487-1.png)
 
 Rohan and Monica are the parents of Roman. If Monica has B blood group and Roman has O blood with the genotypes shown in the image, **What will be the possible genotype of Rohan?**
 

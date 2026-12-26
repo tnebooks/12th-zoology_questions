@@ -10,7 +10,7 @@ tags:
 ---
 Match column I with lymphoid organs with column II describing the organ.
 
-![](question_10103_1.png)
+![](question-10103-1.png)
 
 Identify the correct matching.
 

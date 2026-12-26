@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_11139_1.png)
+![](question-11139-1.png)
 
 **Match the terms in column I to the terms in column II.**
 

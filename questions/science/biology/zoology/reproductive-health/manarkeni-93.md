@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_26452_1.png)
+![](question-26452-1.png)
 
 Analyse the image. **Identify which of the numbers labeled represents amniotic fluid.**
 

@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_1268_1.png)
+![](question-1268-1.png)
 
 **The above table shows the following information about three patients:**
 **Symptoms, Disease causing agent, Site of infection and its Causal factors.

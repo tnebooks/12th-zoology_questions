@@ -10,7 +10,7 @@ tags:
 ---
 From the below image, If you compare each coach of a train to be a amino acid what will be the connectors of the coaches be made up of?
 
-![](question_27874_1.png)
+![](question-27874-1.png)
 
 ---
 **Solution/Explanation:

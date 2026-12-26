@@ -10,7 +10,7 @@ tags:
 ---
 From the given image rightly identify the adaptation of A and B.
 
-![](question_28652_1.png)
+![](question-28652-1.png)
 
 ---
 **Solution/ Explanation:

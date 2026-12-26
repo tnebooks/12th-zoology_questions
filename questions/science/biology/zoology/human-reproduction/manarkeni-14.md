@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9636_1.png)
+![](question-9636-1.png)
 
 **Look at the graph given above. Based on the graph select the option which is true for ovulation.**
 

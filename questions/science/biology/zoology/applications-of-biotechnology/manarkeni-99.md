@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_9884_1.png)
+![](question-9884-1.png)
 
 **Identify the type of ELISA shown in the image above and also choose what happens if enzyme conjugate is forgotten to be added.**
 

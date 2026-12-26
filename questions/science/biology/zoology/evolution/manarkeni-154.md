@@ -10,7 +10,7 @@ tags:
 ---
 **Match column I with II.**
 
-![](question_7697_1.png)
+![](question-7697-1.png)
 
 **Identify the correct matching.**
 

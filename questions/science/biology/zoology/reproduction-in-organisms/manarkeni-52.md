@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24552_1.png)
+![](question-24552-1.png)
 
 In the image provided above, autogamy in paramecium is depicted. **Can you assess and identify an organism which you observe in your day-to-day life that undergoes autogamy?**
 

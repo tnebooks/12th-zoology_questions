@@ -10,7 +10,7 @@ tags:
 ---
 Paramecium reproduces both sexually and asexually. Sexual reproduction occasionally happens when they under stressful condition. Asexual reproduction is the most common type among the species. Sehun wants paramecium to produce a genetically different offspring compared to the parent. What did he do to produce a genetically different paramecium?
 
-![](question_24481_1.png)
+![](question-24481-1.png)
 
 ---
 **Solution/Explanation:**

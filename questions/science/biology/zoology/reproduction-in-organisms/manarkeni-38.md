@@ -10,7 +10,7 @@ tags:
 ---
 You had both male and female Trichonympha, a parasite and observed the organism in a lab to identify its type of reproduction. You found that the mature cells fused together and no gametes were produced by the organism. What could you conclude about its reproduction type?
 
-![](question_24482_1.png)
+![](question-24482-1.png)
 
 ---
 **Solution/Explanation:**

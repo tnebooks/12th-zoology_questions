@@ -8,7 +8,7 @@ answers:
 tags:
   - "manarkeni"
 ---
-![](question_24124_1.jpg)
+![](question-24124-1.jpg)
 
 Analyse the image. **Identify p & q in the image.**
 

@@ -10,7 +10,7 @@ tags:
 ---
 **A codon dictionary is given below.**
 
-![](question_49155_1.png)
+![](question-49155-1.png)
 
 **If the codon CUU codes for Leucine (Leu) amino acid, what will be the amino acid for CUG?**
 

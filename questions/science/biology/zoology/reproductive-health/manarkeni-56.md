@@ -10,7 +10,7 @@ tags:
 ---
 The below images depicts various chromosomal abnormalites. Identify the correct label.
 
-![](question_24717_1.png)
+![](question-24717-1.png)
 
 ---
 **Solution/explanation:

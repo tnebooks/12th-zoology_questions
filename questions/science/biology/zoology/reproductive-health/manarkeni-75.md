@@ -10,7 +10,7 @@ tags:
 ---
 The given image depicts the technique where the ovum is injected with the sperm invitro.
 
-![](question_26434_1.png)
+![](question-26434-1.png)
 
 **Rightly identify the technique shown.
 **

@@ -10,7 +10,7 @@ tags:
 ---
 The fusion of isogametes takes place in isogamy. Observe the image and describe the nature of gametes in isogamy.
 
-![](question_24507_1.png)
+![](question-24507-1.png)
 
 ---
 **Solution/Explanation:**
